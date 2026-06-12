@@ -1,0 +1,91 @@
+PYTHON PROGRAMLAMA PROJESI KURULUM VE GEREKSINIMLER
+===================================================
+
+Bu proje icinde Flask, PyQt5, NumPy, Pandas ve Matplotlib konulari oldugu
+icin proje geneline bir sanal ortam kurulmustur.
+
+
+1) PROJE KLASORUNE GIRME
+------------------------
+
+Terminalde proje klasorune gel:
+
+cd /Users/jarvis/Desktop/FILES/PROJECTS/PYTHON-PROGRAMLAMA
+
+
+2) SANAL ORTAMI AKTIF ETME
+--------------------------
+
+Sanal ortami aktif et:
+
+source .venv/bin/activate
+
+Aktif olunca terminal satirinin basinda genelde (.venv) yazar.
+
+
+3) GEREKLI PAKETLERI KURMA
+--------------------------
+
+Bu bilgisayarda paketler .venv icine kuruldu. Baska bir bilgisayarda tekrar
+kurmak gerekirse sanal ortam aktifken su komut kullanilir:
+
+python -m pip install Flask==3.1.3 matplotlib==3.10.9 numpy==2.4.6 pandas==3.0.3 PyQt5==5.15.11
+
+Kurulan paketler:
+
+- Flask==3.1.3
+- matplotlib==3.10.9
+- numpy==2.4.6
+- pandas==3.0.3
+- PyQt5==5.15.11
+
+
+4) FLASK DOSYASI CALISTIRMA
+---------------------------
+
+Ornek olarak Hafta-11 form dosyasini calistirmak icin:
+
+python 02-KONULAR/Hafta-11/04-form.py
+
+Sonra tarayicidan su adrese gidilir:
+
+http://127.0.0.1:5000/form
+
+Flask uygulamasini durdurmak icin terminalde Ctrl + C yapilir.
+
+
+5) PYQT5 DOSYASI CALISTIRMA
+---------------------------
+
+Ornek olarak Hafta-08 PyQt dosyasini calistirmak icin:
+
+python 02-KONULAR/Hafta-08/01-pyqt-temelleri.py
+
+PyQt5 pencere actigi icin dosya calistirilinca ekrana masaustu penceresi gelir.
+
+
+6) SANAL ORTAMDAN CIKMA
+-----------------------
+
+Isin bitince sanal ortamdan cikmak icin:
+
+deactivate
+
+
+KISA OZET
+---------
+
+Her calismada once:
+
+cd /Users/jarvis/Desktop/FILES/PROJECTS/PYTHON-PROGRAMLAMA
+source .venv/bin/activate
+
+Paketler eksikse bir defa:
+
+python -m pip install Flask==3.1.3 matplotlib==3.10.9 numpy==2.4.6 pandas==3.0.3 PyQt5==5.15.11
+
+Sonra calistirmak istedigin Python dosyasini:
+
+python dosya_yolu.py
+
+seklinde calistirabilirsin.
